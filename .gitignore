@@ -1,0 +1,17 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+
+# Output artifacts
+outputs/*.csv
+!outputs/.gitkeep

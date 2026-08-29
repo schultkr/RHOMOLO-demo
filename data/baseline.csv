@@ -1,0 +1,7 @@
+region,sector,baseline_output,base_cost,trade_exposure
+RegionA,Manufacturing,120.0,1.00,0.35
+RegionA,Services,95.0,1.00,0.10
+RegionB,Manufacturing,110.0,1.00,0.45
+RegionB,Services,105.0,1.00,0.12
+RegionC,Manufacturing,90.0,1.00,0.30
+RegionC,Services,98.0,1.00,0.08
