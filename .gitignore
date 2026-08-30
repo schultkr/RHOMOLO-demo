@@ -15,3 +15,8 @@ dist/
 # Output artifacts
 outputs/*.csv
 !outputs/.gitkeep
+
+# Large raw data (rebuilt on demand by rhomolo_min/io_figaro.py)
+data/raw/
+data/IRIO_2013_extracted/
+# keep the small aggregated / calibrated artefacts under data/processed/
